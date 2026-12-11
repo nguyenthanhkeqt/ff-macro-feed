@@ -1,0 +1,13 @@
+{
+  "symbol": ["FF_USD_GUARD"],
+  "description": ["Forex Factory USD News Guard"],
+  "exchange-listed": "SEED",
+  "exchange-traded": "SEED",
+  "minmovement": 1,
+  "minmovement2": 0,
+  "pricescale": 1,
+  "has-dwm": true,
+  "has-intraday": true,
+  "timezone": "Etc/UTC",
+  "session-regular": "24x7"
+}
